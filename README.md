@@ -24,7 +24,7 @@ Compare persistence, linear trend and direct ordinary least squares (OLS) foreca
 | 6 h | Trend | 3.467 | 4.996 | 27/29 | 4.667 | 16 |
 | 6 h | OLS | 0.828 | 1.054 | 8/29 | 2.625 | 2 |
 
-Threshold 8.888 mg/L; errors in mg/L; six-hour exposure 1.625 weeks (trend ~9.85 and OLS ~1.23 false groups/week). An alarm requires current value >= threshold and forecast < threshold; persistence cannot trigger a pre-crossing alarm by construction. A false group is a contiguous alarm group with no actual downward crossing in any constituent origin's horizon. Event denominators differ by horizon because complete pre-event forecast windows are required. The exposure is short; no uncertainty intervals or external test, and no biological hypoxia labels. At 6 mg/L recall is undefined, not zero. Neither model is accepted for operational deployment. These pilot results suggest a tradeoff between numerical accuracy and detection sensitivity, not a selected alarm policy.
+Threshold 8.888 mg/L; errors in mg/L; six-hour exposure 1.625 weeks (trend ~9.85 and OLS ~1.23 false groups/week). An alarm requires current value >= threshold and forecast < threshold; persistence cannot trigger a pre-crossing alarm by construction. A false group is a contiguous alarm group with no actual downward crossing in any constituent origin's horizon. Event denominators differ by horizon because complete pre-event forecast windows are required. The exposure is short; no uncertainty intervals or external test within E02, and no biological hypoxia labels. At 6 mg/L recall is undefined, not zero. Neither model is accepted for operational deployment. These pilot results suggest a tradeoff between numerical accuracy and detection sensitivity, not a selected alarm policy.
 
 ## Royer dataset: reproduction
 
@@ -38,6 +38,10 @@ python royer/audit_royer.py /path/to/generated-run-directory --code royer/royer_
 ```
 
 The exact v0.2 source code, including its legacy defaults, is preserved to match its recorded SHA-256; always specify paths explicitly. See [original execution evidence](royer/evidence.json), [independent CSV audit](royer/audit_royer.json) and [18 aggregate cases](royer/summary.csv). Original run on 2026-12-16 reported Arrow roundtrip and DuckDB bidirectional equality; independent review on 2026-12-17 verified all six CSV/Parquet file hashes and recalculated every prediction and metric from supplied CSVs (maximum prediction difference 4.88e-11 mg/L). Original ZIP not supplied to this review, Parquet not independently decoded here; original runtime package versions not in evidence; no claim of external reproducibility.
+
+## Additional external exploratory exercise (Tilapia E03)
+
+Independent source from freshwater tilapia aquaculture (Al-Khaldi et al., 2026, DOI 10.3390/s26134242). Training data were restricted to timestamps strictly preceding validation; 6,359 offline rows were excluded at this boundary. There were 17 valid five-minute aggregates below 6 mg/L. At 6 h, trend detected 7/7 eligible episodes with 228 false groups; persistence and OLS detected 0/7 with zero false groups. These are concentration crossings, not biological hypoxia labels or trout validation. See [bilingual report](tilapia/REPORT_ES_EN.md), [protocol](tilapia/PROTOCOL_L03_E03_ES_EN.md), [summary](tilapia/results/summary.csv), [evidence](tilapia/results/evidence.json) and [independent verification](tilapia/verification.json).
 
 ## Reproduction and evidence
 
