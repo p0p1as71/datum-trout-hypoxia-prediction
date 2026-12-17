@@ -4,6 +4,12 @@
 
 **Autor:** Ricardo Rubio Albacete · DATUM LAB · [ORCID](https://orcid.org/0009-0000-2425-584X)
 
+## Candidato editorial v0.2 (17-12-2026)
+
+[Manuscrito bilingüe revisado](manuscript/DATUM_L03_Candidate_ES_EN_v0.2.md) · [Revisión crítica](review/REVIEW_ES_EN.md) · [Manifiesto de auditoría](review/REVIEW_MANIFEST.json).
+
+Sensibilidad posterior con 24 h continuas: 7/7 cruces elegibles de 16 observados a 6 h, 189 grupos sin cruce, 71 previsiones negativas. Sin política de alarmas ni validación en trucha. Los resultados previos quedan intactos; el candidato actual sustituye interpretaciones editoriales anteriores, no las evidencias congeladas. Candidato exploratorio, sin revisión por pares ni aprobación para difusión.
+
 ## Pregunta y hallazgos preliminares
 
 Comparar persistencia, tendencia lineal y mínimos cuadrados ordinarios (OLS) a 1, 3 y 6 h. Piloto **sintético** L03-E01: 60 series de entrenamiento y 90 de prueba independientes, siete días cada una a intervalos de 15 minutos, con descensos graduales, abruptos y condiciones limpias simuladas. La tendencia detectó todos los episodios graduales elegibles del generador sintético; ningún modelo anticipó los abruptos elegibles. No son resultados de campo. Véase [resumen sintético](pilot/L03_summary.csv).
