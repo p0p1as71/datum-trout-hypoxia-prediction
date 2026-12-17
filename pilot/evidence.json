@@ -1,0 +1,60 @@
+{
+  "classification": "exploratory_synthetic",
+  "utc": "2026-12-13T22:44:34.331201+00:00",
+  "versions": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.8"
+  },
+  "code_sha256": "b2a58195d82b4a6173cb3bfb041e800c0884141c14ca2b72b8523140410d5fcb",
+  "protocol_sha256": "dbc155fc0604309c06f86ff36fff46537852a3313d8946fae2369ef5748a6ea1",
+  "deterministic_repeat": true,
+  "tables": {
+    "L02_scenarios": {
+      "rows": 432,
+      "csv_sha256": "46bc3f42615257b371d5eadaa19cb69db799c44b8fbddc9ff2ef2b821e8f512d"
+    },
+    "L02_profiles": {
+      "rows": 2952,
+      "csv_sha256": "922cb95914fe81fc432fb19462a9a73db25d9ee00b65bae729b1a6a12d5bb5e1"
+    },
+    "L03_replicates": {
+      "rows": 810,
+      "csv_sha256": "004c7044e6a98b326379e703c1deab4a951c87472e668343553428e1d07d3d6a"
+    },
+    "L03_summary": {
+      "rows": 27,
+      "csv_sha256": "f6bd6650a886ca610136daa9287545f22c2b6e0b99f6f15e8f08b8fa8d8b176b"
+    },
+    "L03_series": {
+      "rows": 100800,
+      "csv_sha256": "3f7ab201c82d58c0ee3611a446c28d1a5a98bacc35d003ad10c6d4c4fff8dcfe"
+    },
+    "L03_example_predictions": {
+      "rows": 17352,
+      "csv_sha256": "f6d7796dd83639bf3863c0c2c92ec3ca72ab52553bec18cad30c73ce2a05b37d"
+    },
+    "L04_replicates": {
+      "rows": 360,
+      "csv_sha256": "9f7696e1ba4eedbcd098061aa0d8d28b96828ed22bd699eba11afdf5629f0e6d"
+    },
+    "L04_summary": {
+      "rows": 12,
+      "csv_sha256": "cfeebe5406cce98d04aa306d44d3a74944ee9f15c4b0dd86b857ab9fa363d05b"
+    },
+    "L04_series": {
+      "rows": 120960,
+      "csv_sha256": "b3adead824eda0cf31c9be913ce13962c595208c993318bb023f397125931ac9"
+    }
+  },
+  "parquet": "pending_dependencies",
+  "figures": {
+    "L03_es.png": "60ceafae819c64acc4747bd94151bcc2af24ce4f92f0ed76842ddb4b5a2619ba",
+    "L03_en.png": "f0714e1794cc8715370851c5ad5afd7a21434c37794292c1224d34689f8eb7e9",
+    "L02_en.png": "bdcff3bbf5056a462844d420d6a7afe332eaebdcce9146e5a8cdb09a0d611239",
+    "L02_es.png": "f4ad2132fdc1d6d9df4b8f2e424522e3928e823caa280d695903391736cc6f42",
+    "L04_es.png": "cfcfec847a9feeab2a5e1a09748c775a8a3c425f0c3c50c1517ec585bb3edd2c",
+    "L04_en.png": "12f485fb3f8fd95ede06bdd318046acedf7232207955aacebf5ddcda19bab5a0"
+  }
+}

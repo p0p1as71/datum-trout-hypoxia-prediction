@@ -1,0 +1,6 @@
+{
+  "original_sha256": "5c17117dc6f558760e1bd65cd2c8697d9d06c8c23cb545c9499ab2c9a7fe82c8",
+  "portable_sha256": "bfa04ba7efab5d1baaf38cf52ec3f2f6980ec86360ba21838a82e64a5b80e56f",
+  "change": "Remove historical default source path; require explicit --source and --output-root. Numeric body and original evidence unchanged.",
+  "validation": "AST parsed; all statements after first input integrity check identical byte-for-byte; CLI help tested separately; original dataset not present for end-to-end rerun."
+}

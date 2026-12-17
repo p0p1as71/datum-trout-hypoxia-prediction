@@ -1,0 +1,39 @@
+{
+  "audit": "PASS",
+  "scope": "CSV numeric recalculation from received derived endpoints; SHA256 of CSV and Parquet bytes; not an original ZIP rerun or independent Parquet decode",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "source_doi": "10.5281/zenodo.7309038",
+  "source_md5_recorded": "f7571e6edc47bb8421205ce2161b0f20",
+  "source_sha256_recorded": "1492ec8f094524c05a653cfe39beda4653f4362ec5d21f311ab6f5b89b85fcdd",
+  "code_sha256_match": true,
+  "six_file_hashes_match": true,
+  "pairs": 696,
+  "forecast_rows_recalculated": 2481,
+  "summary_rows_recalculated": 18,
+  "max_absolute_prediction_difference_mg_l": 4.873434988894587e-11,
+  "dataset_start": "2019-07-03 00:00:00",
+  "dataset_end": "2019-07-31 23:00:00",
+  "train_rows": 417,
+  "test_rows": 279,
+  "threshold_mg_l": {
+    "illustrative_6mg_l": 6.0,
+    "training_p05": 8.888
+  },
+  "delta_signs": {
+    "in_gt_out": 141,
+    "in_lt_out": 549,
+    "equal": 6
+  },
+  "out_below_6_all_rows": 0,
+  "in_below_6_all_rows": 0,
+  "parquet_semantic_check": "reported passed by original execution; independent decode unavailable",
+  "limits": [
+    "Source SHA256 recorded in evidence, original ZIP not supplied to audit.",
+    "Original execution lacks dependency versions in evidence.",
+    "No physical clock correction, source instrument validation or independent field validation.",
+    "No external validation; threshold is relative, not biological hypoxia. Persistence cannot generate a pre-crossing alarm under this rule.",
+    "Finite CSV decimal precision; numeric tolerance 1e-10."
+  ]
+}

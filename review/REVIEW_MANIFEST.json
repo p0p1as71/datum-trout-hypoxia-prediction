@@ -1,0 +1,40 @@
+{
+  "study": "L03",
+  "classification": "post-hoc editorial audit; no model tuning; no field acceptance",
+  "utc": "2026-12-17T18:36:32.432180+00:00",
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "sqlite": "3.55.0"
+  },
+  "inputs": {
+    "evidence.json": "77285ddf1168cab11e656111308259713088ad73934caa3482c18804c89af8ba",
+    "forecasts.csv": "f32563aa2f585bfe2f45178f3156628bf8f290c530b11093e3f89f45a905c3ea",
+    "summary.csv": "e0df0b9e3357b3fe64a670f846960fcfc2a3ec1e2ee51e3d5fd15b972a01ef5a",
+    "offline.csv": "2d4de6a443cdfd0a3632c2ec18d8d269af05cb958824b7868bd5d6a1c0cb6dc6",
+    "live.csv": "fca41a11a1bda253c35c075decbb5feca8e69eedb41f7d9140fdd3fe4e90386b"
+  },
+  "artifacts": {
+    "REVIEW_ES_EN.md": "24cdf276acce9cedb277cf9f5ba7af48e094516a42fd3624ff6d42ea7d756f97",
+    "check_l03.json": "ceaa1d790372e061d27a477ef24e507e40543afa7242bf38b8c5779203095a02",
+    "check_l03.py": "55ec30b86facf024304d337805867b2036945c3adec1dd9aee683fcac5a460ea"
+  },
+  "parquet_duckdb_arrow": "not independently executed; dependencies absent; original evidence preserved",
+  "author_review": "pending",
+  "editorial_candidate": {
+    "markdown": {
+      "sha256": "3f4a3ec403779686748b1fd74e1d7e79605c163510225e0e0e1406522bb15656",
+      "bytes": 17007
+    },
+    "generated_pdf": {
+      "sha256": "6eb63c087ec6dfd34402aa3c36c8f6b5b5648680a45b77d1e1c79089393b484f",
+      "bytes": 102245
+    },
+    "saved_library_pdf": {
+      "sha256": "b7200397aa2e91d878ea45b50b3daef1071d85434d76058ff60075bb40481360",
+      "bytes": 127232
+    },
+    "readback_verification": "5 pages, exact extracted text and rendered pixels; saved PDF bytes differ from local render; both hashes recorded"
+  }
+}

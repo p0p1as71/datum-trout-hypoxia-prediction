@@ -1,0 +1,9 @@
+# L03 — Release authorization and rights / Autorización y derechos
+
+**17 de diciembre de 2026 / 17 December 2026 · v0.2.1.** Owner authorized public dissemination as an exploratory preprint. This is not peer review, external validation or operational approval. / El autor autorizó la difusión pública como preprint exploratorio. No equivale a revisión por pares, validación externa ni aceptación operativa.
+
+- Software and associated code documentation retain the existing MIT LICENSE. / El software y su documentación técnica mantienen la licencia MIT existente.
+- Original preprint text v0.2.1 is licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/), by Ricardo Rubio Albacete, ORCID [0009-0000-2425-584X](https://orcid.org/0009-0000-2425-584X). Third-party data and articles are not relicensed; see source licenses in their respective manifests. / El texto original del preprint se difunde bajo CC BY 4.0, y los datos y artículos de terceros mantienen sus derechos propios.
+- No original third-party measurement rows, private company data, credentials or sensitive infrastructure details are included in the release tree. / No se incluyen filas originales de mediciones de terceros, datos internos de empresas, credenciales ni datos de infraestructura sensibles.
+- The original study protocols, calculations, review and candidate v0.2 are retained as historical evidence. References in those dated documents to pending authorization reflect the prior status. Changes in v0.2.1 are editorial only. / Se preservan protocolos, cálculos, revisión y candidato v0.2 como evidencia histórica. Las referencias previas a autorización pendiente reflejan el estado anterior. Los cambios v0.2.1 son editoriales.
+- Scientific limitations, including lack of field validation, are unchanged. / Las limitaciones científicas, incluida la falta de validación de campo, permanecen intactas.

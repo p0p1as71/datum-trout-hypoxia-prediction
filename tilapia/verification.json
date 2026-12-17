@@ -1,0 +1,11 @@
+{
+  "audit": "PASS",
+  "source_files_sha256": 3,
+  "output_files_sha256": 4,
+  "offline_grid_recomputed": 1329,
+  "live_grid_recomputed": 2519,
+  "forecasts_recomputed": 17073,
+  "metric_rows_recomputed": 18,
+  "independent_method": "stdlib aggregation and explicit timestamp lookup; QR least-squares; independent alarm groups and event loop",
+  "scope": "Integrity and numeric reproduction, not field or biological validation."
+}

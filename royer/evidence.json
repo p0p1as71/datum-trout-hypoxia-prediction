@@ -1,0 +1,67 @@
+{
+  "version": "0.2",
+  "temporal_alignment": {
+    "method": "floor to hour, exact observed offsets required",
+    "in_offset_s": 18,
+    "out_offset_s": 0,
+    "paired_rows": 696,
+    "unmatched_in": 0,
+    "unmatched_out": 0,
+    "original_timestamps_preserved": true,
+    "interpretation": "Same nominal hour, not simultaneous physical measurement. Clock-offset cause unknown."
+  },
+  "classification": "exploratory_public_dataset",
+  "utc": "2026-12-16T05:15:44.119358+00:00",
+  "source_doi": "10.5281/zenodo.7309038",
+  "source_md5": "f7571e6edc47bb8421205ce2161b0f20",
+  "source_sha256": "1492ec8f094524c05a653cfe39beda4653f4362ec5d21f311ab6f5b89b85fcdd",
+  "code_sha256": "5c17117dc6f558760e1bd65cd2c8697d9d06c8c23cb545c9499ab2c9a7fe82c8",
+  "license": "CC BY 4.0",
+  "rows": 696,
+  "train_rows": 417,
+  "thresholds": {
+    "illustrative_6mg_l": 6.0,
+    "training_p05": 8.888
+  },
+  "limits": "One site; nominal-hour pairs separated by 18 seconds; endpoint data only; no spatial or field hypoxia validation; no independently measured respiration; no CD-KF reproduction. P05 is a relative low-DO event, not biological hypoxia.",
+  "tables": {
+    "endpoints": {
+      "rows": 696,
+      "csv_sha256": "be859f14dcaac6c2dafd076e71c2534e6f6b6cb08cfb062120a67fb77cc660fc",
+      "parquet_sha256": "ffb4781f14f6821f77e85cae993681173e3af4778a18615a9a2c9973f494aa79",
+      "arrow": true,
+      "duckdb": true
+    },
+    "forecasts": {
+      "rows": 2481,
+      "csv_sha256": "de801c5b621b9de26e462ec2893a47453aa98493c25b8cdfb4beace1a6dc82aa",
+      "parquet_sha256": "a7f7789278e0eef3d1d940e9a42bb8f4550d368d1fbb8f58b3ee6c4511f6eb60",
+      "arrow": true,
+      "duckdb": true
+    },
+    "summary": {
+      "rows": 18,
+      "csv_sha256": "3db8a94cebee03595750fac8ddb0c296af4767f6bbe143f01b59e2e9f9e791f8",
+      "parquet_sha256": "a9249d29da44297e9b735c20ba3c4c694eaef763ed3ab3254c4aedc35a1a4363",
+      "arrow": true,
+      "duckdb": true
+    }
+  },
+  "endpoint_stats": {
+    "ODO.mg.L_in": {
+      "min": 6.01,
+      "mean": 9.203045977011493,
+      "max": 10.2
+    },
+    "ODO.mg.L_out": {
+      "min": 6.16,
+      "mean": 9.536206896551725,
+      "max": 10.89
+    },
+    "delta_od_mg_l": {
+      "min": -3.6899999999999995,
+      "mean": -0.3331609195402299,
+      "max": 3.74
+    }
+  }
+}
