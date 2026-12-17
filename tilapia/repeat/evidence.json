@@ -1,0 +1,163 @@
+{
+  "study": "L03-E03",
+  "classification": "exploratory external method replication; different species; refitted models",
+  "utc": "2026-12-17T18:00:10.407563+00:00",
+  "source_doi": "10.3390/s26134242",
+  "source_commit": "d95207b6f129c3de1f426ec90eed5a38f46832b8",
+  "source_license": "CC BY 4.0 per repository",
+  "inputs": {
+    "raw_readings.csv": {
+      "git_blob": "2c0eed3dcda3d338f48e643f35dbc07b3664264f",
+      "sha256": "8ecfdaaeba6d996a6000503a7323d82e26087bc2cf6fe3b6d0c9fe0bf477c73b",
+      "bytes": 2320462,
+      "url": "https://raw.githubusercontent.com/AhmedTheNetCoder/DO-Forecasting-Tilapia-Dataset/d95207b6f129c3de1f426ec90eed5a38f46832b8/data/raw/offline/raw_readings.csv"
+    },
+    "raw_readings_new.csv": {
+      "git_blob": "24682fcec080ddefbfc1bdf3ab1a480f68559701",
+      "sha256": "2bcac5df93a84eaec2d4be477254673d2aa72bdd37c3b76d3d4b27ed29969f95",
+      "bytes": 5719435,
+      "url": "https://raw.githubusercontent.com/AhmedTheNetCoder/DO-Forecasting-Tilapia-Dataset/d95207b6f129c3de1f426ec90eed5a38f46832b8/data/raw/live/raw_readings_new.csv"
+    },
+    "aggregated_data.csv": {
+      "git_blob": "10bcf13124fb02a2ab8d1183bdcab3394fba1f70",
+      "sha256": "4c5c8631799f28c87d7cf5861b12e62348713716e18f7b514ae117b69d3eed98",
+      "bytes": 130779,
+      "url": "https://raw.githubusercontent.com/AhmedTheNetCoder/DO-Forecasting-Tilapia-Dataset/d95207b6f129c3de1f426ec90eed5a38f46832b8/data/processed/aggregated_data.csv"
+    }
+  },
+  "source_aggregate_excluded": {
+    "observed_rows": 897,
+    "documented_rows": 3041,
+    "start": "2026-03-26 19:55:00",
+    "end": "2026-04-27 22:10:00",
+    "reason": "date and row count mismatch"
+  },
+  "quality": {
+    "offline": {
+      "raw_original_rows": 41663,
+      "raw_original_start": "2026-03-26 19:56:13.394171",
+      "raw_original_end": "2026-04-27 22:15:35.227306",
+      "excluded_at_or_after_live_start": 6359,
+      "identical_duplicate_rows_removed": 539,
+      "conflicting_timestamp_rows_removed": 4,
+      "invalid_do_rows": 0,
+      "used_raw_rows": 34761,
+      "grid_windows": 1329,
+      "valid_windows": 750,
+      "invalid_windows": 579,
+      "min_valid_mean": 4.591159090909091,
+      "max_valid_mean": 10.09142857142857,
+      "valid_mean_below_6": 7,
+      "start_window_close": "2026-03-26 20:00:00",
+      "end_window_close": "2026-03-31 10:40:00",
+      "additional_windows_excluded_for_boundary": 0
+    },
+    "live": {
+      "raw_original_rows": 102670,
+      "raw_original_start": "2026-04-01 13:57:04.226656",
+      "raw_original_end": "2026-04-10 07:49:34.631639",
+      "excluded_at_or_after_live_start": 0,
+      "identical_duplicate_rows_removed": 0,
+      "conflicting_timestamp_rows_removed": 0,
+      "invalid_do_rows": 0,
+      "used_raw_rows": 102670,
+      "grid_windows": 2519,
+      "valid_windows": 2276,
+      "invalid_windows": 243,
+      "min_valid_mean": 4.906173913043478,
+      "max_valid_mean": 13.027249999999999,
+      "valid_mean_below_6": 17,
+      "start_window_close": "2026-04-01 14:00:00",
+      "end_window_close": "2026-04-10 07:50:00"
+    }
+  },
+  "thresholds": {
+    "illustrative_6mg_l": 6.0,
+    "offline_p05": 7.033696428571429
+  },
+  "fits": [
+    {
+      "horizon_h": 1.0,
+      "train_origins": 212,
+      "test_origins": 1953,
+      "rank": 10,
+      "status": "evaluated",
+      "coefficients": [
+        13.18045664498654,
+        -0.11624341014885586,
+        -0.0981494382998282,
+        -0.03833460630024767,
+        -0.07206735892037999,
+        -0.10149831208166252,
+        -0.07924236014918729,
+        -0.10895280884682118,
+        0.007648922992640455,
+        0.15959237784296765
+      ]
+    },
+    {
+      "horizon_h": 3.0,
+      "train_origins": 188,
+      "test_origins": 1905,
+      "rank": 10,
+      "status": "evaluated",
+      "coefficients": [
+        8.927885717525104,
+        -0.012025889591589213,
+        -0.04157864700258293,
+        0.019017419267507437,
+        0.0834019029226775,
+        -0.05492963451787095,
+        -0.020685205668764303,
+        -0.06712332877998609,
+        -0.092821766614758,
+        0.12390871584016433
+      ]
+    },
+    {
+      "horizon_h": 6.0,
+      "train_origins": 152,
+      "test_origins": 1833,
+      "rank": 10,
+      "status": "evaluated",
+      "coefficients": [
+        8.88886580572544,
+        0.09385422014184397,
+        -0.16331393213228462,
+        0.09485746642535034,
+        -0.059050071151172126,
+        -0.01419769110793643,
+        0.042937715636040964,
+        -0.05641613979524714,
+        0.12824942863883435,
+        -0.09119693016965166
+      ]
+    }
+  ],
+  "outputs": {
+    "summary.csv": {
+      "rows": 18,
+      "sha256": "e0df0b9e3357b3fe64a670f846960fcfc2a3ec1e2ee51e3d5fd15b972a01ef5a"
+    },
+    "forecasts.csv": {
+      "rows": 17073,
+      "sha256": "f32563aa2f585bfe2f45178f3156628bf8f290c530b11093e3f89f45a905c3ea"
+    },
+    "offline.csv": {
+      "rows": 1329,
+      "sha256": "2d4de6a443cdfd0a3632c2ec18d8d269af05cb958824b7868bd5d6a1c0cb6dc6"
+    },
+    "live.csv": {
+      "rows": 2519,
+      "sha256": "fca41a11a1bda253c35c075decbb5feca8e69eedb41f7d9140fdd3fe4e90386b"
+    }
+  },
+  "code_sha256": "9ae74c3cba2898bdf0c4b91dc6c79dd602ed95e864eb9a4311e65b6eb36364d6",
+  "protocol_sha256": "ec3b9add9977b03ad6b9c01d14b99a0d7596df3c67700a58b99bf4f3c88cd2a3",
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  },
+  "limitations": "No biological hypoxia labels; no trout field validation; low DO only. Training offline before first live time; source aggregate discrepancy and offline timestamps beyond live start retained in evidence. No tuning on live."
+}
