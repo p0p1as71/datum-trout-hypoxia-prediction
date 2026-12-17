@@ -4,11 +4,17 @@
 
 **Author:** Ricardo Rubio Albacete · DATUM LAB · [ORCID](https://orcid.org/0009-0000-2425-584X)
 
-## Editorial candidate v0.2 (2026-12-17)
+## Exploratory preprint v0.2.1 — 2026-12-17
+
+[Bilingual PDF](manuscript/DATUM_L03_Preprint_ES_EN_v0.2.1.pdf) · [Source manuscript](manuscript/DATUM_L03_Preprint_ES_EN_v0.2.1.md) · [Rights and release](publication/RIGHTS_AND_RELEASE.md) · [SHA-256 manifest](publication/PUBLICATION_MANIFEST.json).
+
+Author authorized dissemination as an exploratory preprint on 2026-12-17. Not peer-reviewed or field-validated; not an operational recommendation. No DOI assigned to this line. Original text CC BY 4.0; code MIT; third-party data retain their rights.
+
+## Historical editorial candidate v0.2 (2026-12-17)
 
 [Revised bilingual manuscript](manuscript/DATUM_L03_Candidate_ES_EN_v0.2.md) · [Critical review](review/REVIEW_ES_EN.md) · [Audit manifest](review/REVIEW_MANIFEST.json).
 
-Post-hoc continuous 24h history sensitivity: 7/7 eligible of 16 observed downward crossings at 6h, 189 unmatched groups, 71 negative predictions. No alarm policy or trout validation. Earlier pilot and external experiment outputs remain unchanged; this candidate supersedes prior editorial interpretations, not the frozen evidence. Exploratory preprint candidate only; not peer-reviewed or approved for release.
+Post-hoc continuous 24h history sensitivity: 7/7 eligible of 16 observed downward crossings at 6h, 189 unmatched groups, 71 negative predictions. No alarm policy or trout validation. Earlier pilot and external experiment outputs remain unchanged; this candidate supersedes prior editorial interpretations, not the frozen evidence. Historical candidate, superseded by v0.2.1 above.
 
 ## Research question and preliminary findings
 
@@ -34,6 +40,8 @@ Threshold 8.888 mg/L; errors in mg/L; six-hour exposure 1.625 weeks (trend ~9.85
 
 ## Royer dataset: reproduction
 
+For new runs, use the [portable variant](royer/royer_exploratory_portable.py) with required `--source` and `--output-root`. Historical script preserved for traceability; portable variant has not been rerun with the original ZIP.
+
 Obtain the original ZIP from Edouard Royer (2022), *Royer & Pastres, Kalman Filter applied to Oxygen estimation in Land-based Aquaculture*, Zenodo v1: [10.5281/zenodo.7309038](https://doi.org/10.5281/zenodo.7309038) (published MD5 `f7571e6edc47bb8421205ce2161b0f20`; CC BY 4.0 as recorded in original provenance). Related paper [10.1007/s10499-022-01028-w](https://doi.org/10.1007/s10499-022-01028-w). The original ZIP, paired rows and individual forecasts are not redistributed here. The included summary is a DATUM LAB derivative, not the authors' original results.
 
 Run in an environment with NumPy, pandas, pyarrow and DuckDB (normal Python, not optimized mode):
@@ -55,6 +63,6 @@ The frozen [joint synthetic pilot protocol](pilot/PROTOCOL_ES_EN.md), [sources](
 
 ## Scientific status
 
-Exploratory research only. No scientific acceptance, operational threshold, deployment, independent field validation or DOI for this line is claimed. Repository preparation does not imply authorization to publish. Third-party sources retain their respective rights. Original software is covered by the repository MIT license.
+Exploratory research only. No scientific acceptance, operational threshold, deployment, independent field validation or DOI for this line is claimed. Release authorization applies only to the v0.2.1 exploratory preprint. Third-party sources retain their respective rights. Original software is covered by the repository MIT license.
 
 [L01 — Biometric sampling](https://github.com/p0p1as71/datum-trout-biometric-sampling) · [L01 preprint](https://doi.org/10.5281/zenodo.25167461)
