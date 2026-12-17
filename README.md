@@ -4,6 +4,12 @@
 
 **Author:** Ricardo Rubio Albacete · DATUM LAB · [ORCID](https://orcid.org/0009-0000-2425-584X)
 
+## Editorial candidate v0.2 (2026-12-17)
+
+[Revised bilingual manuscript](manuscript/DATUM_L03_Candidate_ES_EN_v0.2.md) · [Critical review](review/REVIEW_ES_EN.md) · [Audit manifest](review/REVIEW_MANIFEST.json).
+
+Post-hoc continuous 24h history sensitivity: 7/7 eligible of 16 observed downward crossings at 6h, 189 unmatched groups, 71 negative predictions. No alarm policy or trout validation. Earlier pilot and external experiment outputs remain unchanged; this candidate supersedes prior editorial interpretations, not the frozen evidence. Exploratory preprint candidate only; not peer-reviewed or approved for release.
+
 ## Research question and preliminary findings
 
 Compare persistence, linear trend and direct ordinary least squares (OLS) forecasts at 1, 3 and 6 h. L03-E01 **synthetic** pilot: 60 training series and 90 independent test series, seven days each with 15-min sampling; simulated gradual, abrupt and clean conditions. Trend detected all eligible gradual events under the synthetic generator; no model anticipated eligible abrupt events. These are not field results. See [synthetic summary](pilot/L03_summary.csv).
