@@ -1,5 +1,11 @@
 # DATUM LAB — Early prediction of low dissolved oxygen in rainbow trout aquaculture (L03)
 
+## Illustrated preprint v0.2.3 · 2026-12-18
+
+[English PDF](manuscript/DATUM_L03_Article_EN_v0.2.3.pdf) · [PDF español](manuscript/DATUM_L03_Article_ES_v0.2.3.pdf) · [Suplemento / Supplement](manuscript/DATUM_L03_Supplement_ES_EN_v0.2.3.pdf)
+
+Separate language editions. Exploratory, without field validation or peer review. Earlier editions below.
+
 [Castellano](README.es.md)
 
 **Author:** Ricardo Rubio Albacete · DATUM LAB · [ORCID](https://orcid.org/0009-0000-2425-584X)

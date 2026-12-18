@@ -1,5 +1,11 @@
 # DATUM LAB — Predicción temprana de descensos de oxígeno disuelto en trucha arcoíris (L03)
 
+## Preprint ilustrado v0.2.3 · 2026-12-18
+
+[English PDF](manuscript/DATUM_L03_Article_EN_v0.2.3.pdf) · [PDF español](manuscript/DATUM_L03_Article_ES_v0.2.3.pdf) · [Suplemento / Supplement](manuscript/DATUM_L03_Supplement_ES_EN_v0.2.3.pdf)
+
+Ediciones separadas por idioma. Investigación exploratoria sin validación de campo ni revisión por pares. Versiones anteriores a continuación.
+
 [English](README.md)
 
 **Autor:** Ricardo Rubio Albacete · DATUM LAB · [ORCID](https://orcid.org/0009-0000-2425-584X)
