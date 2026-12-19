@@ -1,5 +1,7 @@
 # DATUM LAB — Early prediction of low dissolved oxygen in rainbow trout aquaculture (L03)
 
+**Zenodo · v0.2.3** [10.5281/zenodo.25421573](https://doi.org/10.5281/zenodo.25421573)
+
 ## Illustrated preprint v0.2.3 · 2026-12-18
 
 [English PDF](manuscript/DATUM_L03_Article_EN_v0.2.3.pdf) · [PDF español](manuscript/DATUM_L03_Article_ES_v0.2.3.pdf) · [Suplemento / Supplement](manuscript/DATUM_L03_Supplement_ES_EN_v0.2.3.pdf)
@@ -14,7 +16,7 @@ Separate language editions. Exploratory, without field validation or peer review
 
 [Bilingual PDF](manuscript/DATUM_L03_Preprint_ES_EN_v0.2.1.pdf) · [Source manuscript](manuscript/DATUM_L03_Preprint_ES_EN_v0.2.1.md) · [Rights and release](publication/RIGHTS_AND_RELEASE.md) · [SHA-256 manifest](publication/PUBLICATION_MANIFEST.json).
 
-Author authorized dissemination as an exploratory preprint on 2026-12-17. Not peer-reviewed or field-validated; not an operational recommendation. No DOI assigned to this line. Original text CC BY 4.0; code MIT; third-party data retain their rights.
+Author authorized dissemination as an exploratory preprint on 2026-12-17. Not peer-reviewed or field-validated; not an operational recommendation. Original text CC BY 4.0; code MIT; third-party data retain their rights.
 
 ## Historical editorial candidate v0.2 (2026-12-17)
 
@@ -69,6 +71,6 @@ The frozen [joint synthetic pilot protocol](pilot/PROTOCOL_ES_EN.md), [sources](
 
 ## Scientific status
 
-Exploratory research only. No scientific acceptance, operational threshold, deployment, independent field validation or DOI for this line is claimed. Release authorization applies only to the v0.2.1 exploratory preprint. Third-party sources retain their respective rights. Original software is covered by the repository MIT license.
+Exploratory research only. No scientific acceptance, operational threshold, deployment or independent field validation is claimed. Release authorization applies only to the v0.2.1 exploratory preprint. Third-party sources retain their respective rights. Original software is covered by the repository MIT license.
 
 [L01 — Biometric sampling](https://github.com/p0p1as71/datum-trout-biometric-sampling) · [L01 preprint](https://doi.org/10.5281/zenodo.25167461)

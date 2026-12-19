@@ -1,5 +1,7 @@
 # DATUM LAB — Predicción temprana de descensos de oxígeno disuelto en trucha arcoíris (L03)
 
+**Zenodo · v0.2.3** [10.5281/zenodo.25421573](https://doi.org/10.5281/zenodo.25421573)
+
 ## Preprint ilustrado v0.2.3 · 2026-12-18
 
 [English PDF](manuscript/DATUM_L03_Article_EN_v0.2.3.pdf) · [PDF español](manuscript/DATUM_L03_Article_ES_v0.2.3.pdf) · [Suplemento / Supplement](manuscript/DATUM_L03_Supplement_ES_EN_v0.2.3.pdf)
@@ -14,7 +16,7 @@ Ediciones separadas por idioma. Investigación exploratoria sin validación de c
 
 [PDF bilingüe](manuscript/DATUM_L03_Preprint_ES_EN_v0.2.1.pdf) · [Texto fuente](manuscript/DATUM_L03_Preprint_ES_EN_v0.2.1.md) · [Derechos y difusión](publication/RIGHTS_AND_RELEASE.md) · [Manifiesto SHA-256](publication/PUBLICATION_MANIFEST.json).
 
-El autor autorizó su difusión como preprint exploratorio el 17-12-2026. No revisado por pares ni validado en campo; no es una consigna operacional. No hay DOI asignado a esta línea. El texto original está bajo CC BY 4.0, el software MIT; los datos de terceros conservan sus derechos.
+El autor autorizó su difusión como preprint exploratorio el 17-12-2026. No revisado por pares ni validado en campo; no es una consigna operacional. El texto original está bajo CC BY 4.0, el software MIT; los datos de terceros conservan sus derechos.
 
 ## Candidato editorial histórico v0.2 (17-12-2026)
 
@@ -69,6 +71,6 @@ Se preservan el [protocolo congelado del piloto sintético conjunto](pilot/PROTO
 
 ## Estado científico
 
-Investigación exclusivamente exploratoria. No se declara aceptación científica, consigna operativa, despliegue, validación de campo independiente ni DOI para esta línea. La autorización de publicación se limita al preprint v0.2.1. Las fuentes de terceros conservan sus derechos respectivos. El software original se rige por la licencia MIT del repositorio.
+Investigación exclusivamente exploratoria. No se declara aceptación científica, consigna operativa, despliegue ni validación de campo independiente. La autorización de publicación se limita al preprint v0.2.1. Las fuentes de terceros conservan sus derechos respectivos. El software original se rige por la licencia MIT del repositorio.
 
 [L01 — Biometric sampling](https://github.com/p0p1as71/datum-trout-biometric-sampling) · [L01 preprint](https://doi.org/10.5281/zenodo.25167461)
